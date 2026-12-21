@@ -23,6 +23,15 @@
       "port": 30303
     },
     {
+      "enr": "enr:-KO4QF9ypbn5ceOvcBxuP0o5cRNSU8QwEwZ2xqyDhvVjbP0kcqSRh_55tanLoU3BImndfCmnfos9hpIPLJJoPy6isAKGAaKDfAEXg2V0aMfGhAfJRi6AgmlkgnY0gmlwhGfgNJ2Jc2VjcDI1NmsxoQIGbNKMN86LM3Sua1p2L2NW6SYuuuLqv3aKr1EL-c3MJ4RzbmFwwIN0Y3CCdl-DdWRwgnZf",
+      "enode": "enode://066cd28c37ce8b3374ae6b5a762f6356e9262ebae2eabf768aaf510bf9cdcc2703b0bb69f37e73061856b2b6e3023bd18dcdf646481330e94ddc4f062646c574@103.224.52.157:30303",
+      "pubkey": "066cd28c37ce8b3374ae6b5a762f6356e9262ebae2eabf768aaf510bf9cdcc2703b0bb69f37e73061856b2b6e3023bd18dcdf646481330e94ddc4f062646c574",
+      "score": 0,
+      "lastResponse": "0001-01-01T00:00:00Z",
+      "ip": "103.224.52.157",
+      "port": 30303
+    },
+    {
       "enr": "enr:-Ku4QJHc72gzxj3pITd2UpdTScmTKCLD5p989498_FknlycDe0TdSePYdxGdcaEJmwewco74oRsWPxZLpIsvz9_TYB6GAZ1PraDeg2V0aMfGhAfJRi6AgmlkgnY0gmlwhGced_2Jc2VjcDI1NmsxoQIBAfJNu6_ib4NWD5YorUQj8jaXCQ4BUWc1ZEIWtIiZLYRzbmFwwIN0Y3CCdl-DdWRwgvGYhHVkcDaCdl8",
       "enode": "enode://0101f24dbbafe26f83560f9628ad4423f23697090e01516735644216b488992d04adbfdd0c2d980c99e09e9ff8fb9487e3b2a5761d06ada1c92ae2f1b3821d44@103.30.119.253:30303?discport=61848",
       "pubkey": "0101f24dbbafe26f83560f9628ad4423f23697090e01516735644216b488992d04adbfdd0c2d980c99e09e9ff8fb9487e3b2a5761d06ada1c92ae2f1b3821d44",
@@ -56,15 +65,6 @@
       "score": 0,
       "lastResponse": "0001-01-01T00:00:00Z",
       "ip": "108.172.11.110",
-      "port": 30303
-    },
-    {
-      "enr": "enr:-KO4QASxRRj_NLkg6chlyH-kKSQwytgj5SrSAfF922EFvvsmMXLZAecxTH1QCwzyYivmHMm4iipZpsG4eZJLg_IB5YWGAaKT38Lwg2V0aMfGhAfJRi6AgmlkgnY0gmlwhGz7QzCJc2VjcDI1NmsxoQLV1yeHQwj-mkQeQ7T8XEZ-ZU2bppneh7sd58OxaLf4poRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://d5d727874308fe9a441e43b4fc5c467e654d9ba699de87bb1de7c3b168b7f8a6c289f51f1b711877b1fdd93be6d3806749fc9df14a34c9a0c872c3baf46c4ed6@108.251.67.48:30303",
-      "pubkey": "d5d727874308fe9a441e43b4fc5c467e654d9ba699de87bb1de7c3b168b7f8a6c289f51f1b711877b1fdd93be6d3806749fc9df14a34c9a0c872c3baf46c4ed6",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "108.251.67.48",
       "port": 30303
     },
     {
@@ -104,30 +104,12 @@
       "port": 30303
     },
     {
-      "enr": "enr:-KO4QPrM8uTH748NwP_GriA6EgDH01RUVTKMv7sOY0noC6bYGKrULhBqfkmo5mlr4oHZy9S0ECYGpAFEWi6Ok9xmrTKGAaJyosCBg2V0aMfGhAfJRi6AgmlkgnY0gmlwhA3WzEGJc2VjcDI1NmsxoQLyn7O_f-8YH15JowjmjsbgPhVvDOJNLqeb2nbw1C6Ru4RzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://f29fb3bf7fef181f5e49a308e68ec6e03e156f0ce24d2ea79bda76f0d42e91bbfcc4245574414cadf3e87aceab28f207a23be4983327dd1ffc6bac412db15a0a@13.214.204.65:30303",
-      "pubkey": "f29fb3bf7fef181f5e49a308e68ec6e03e156f0ce24d2ea79bda76f0d42e91bbfcc4245574414cadf3e87aceab28f207a23be4983327dd1ffc6bac412db15a0a",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "13.214.204.65",
-      "port": 30303
-    },
-    {
       "enr": "enr:-KO4QBEUocLpK4pp_Dg598FWDWG1WK6CDDzrgcioJy2wl3gvaNnejXC9m4nL6rkwLniPTF0OWI4rKEIwAN3oe0TtlNOGAZ3uKbFvg2V0aMfGhAfJRi6AgmlkgnY0gmlwhA3WzZeJc2VjcDI1NmsxoQKCbE__AaOFRYr1vK3o8XjyfV_FG9NBnuiJ6THJuflgAIRzbmFwwIN0Y3CCdl-DdWRwgnZf",
       "enode": "enode://826c4fff01a385458af5bcade8f178f27d5fc51bd3419ee889e931c9b9f96000232f898e1070e9bc82e4387f6b7a499768d259a2bf7dd9ac9b32187b3de859f0@13.214.205.151:30303",
       "pubkey": "826c4fff01a385458af5bcade8f178f27d5fc51bd3419ee889e931c9b9f96000232f898e1070e9bc82e4387f6b7a499768d259a2bf7dd9ac9b32187b3de859f0",
       "score": 0,
       "lastResponse": "0001-01-01T00:00:00Z",
       "ip": "13.214.205.151",
-      "port": 30303
-    },
-    {
-      "enr": "enr:-KO4QE8kY8hi_0oX4J4A5W1KGO00KUQm0lZ449cKFO14BrLFezqRjUppYa8paaJHyWvzUHluGsAJtkX5-J80DRsm9meGAaIrfCzeg2V0aMfGhAfJRi6AgmlkgnY0gmlwhA3W2K-Jc2VjcDI1NmsxoQLqbVBHguwdcwKzugDbRTX1AEr9n78CMNgZhMDJXj9jPYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://ea6d504782ec1d7302b3ba00db4535f5004afd9fbf0230d81984c0c95e3f633deedef09b67124312e912a95199aa69b7a7629f237834302b892f168715aeadce@13.214.216.175:30303",
-      "pubkey": "ea6d504782ec1d7302b3ba00db4535f5004afd9fbf0230d81984c0c95e3f633deedef09b67124312e912a95199aa69b7a7629f237834302b892f168715aeadce",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "13.214.216.175",
       "port": 30303
     },
     {
@@ -158,30 +140,12 @@
       "port": 30303
     },
     {
-      "enr": "enr:-KO4QPUGLBFY9I52qmhcHgo60oCV-lv0f1cJvTiqE3NDB1X1L2DNTsNYqFzMeAs5pzyGlbrBsRPDC2cwH5euXHpvyeKGAaH0e-p9g2V0aMfGhAfJRi6AgmlkgnY0gmlwhA3nAoeJc2VjcDI1NmsxoQI_lVi9zs2YsRYY8xHeYL2cieT5YgrQ7Lq_403ew0yErYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://3f9558bdcecd98b11618f311de60bd9c89e4f9620ad0ecbabfe34ddec34c84ad1df60aa3f08b80aed8422173e87150334eddc54a2f0e90cc18883d0fb6e7cfec@13.231.2.135:30303",
-      "pubkey": "3f9558bdcecd98b11618f311de60bd9c89e4f9620ad0ecbabfe34ddec34c84ad1df60aa3f08b80aed8422173e87150334eddc54a2f0e90cc18883d0fb6e7cfec",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "13.231.2.135",
-      "port": 30303
-    },
-    {
       "enr": "enr:-J24QLdRch5MYvYMLKbFaYNB6saqRKU59CZy5TWOYjcnhNxHQ18lRmcgE-CUjk-LtrlebTA5e4zEMJWa2Hmf1qmaRfCGAZ4ZZNweg2V0aMfGhAfJRi6AgmlkgnY0gmlwhIe1dnuJc2VjcDI1NmsxoQPnI2peJL5sOgvuEFR1IARKKPca9Qb9SNLHyaTglQmDu4N0Y3CCdl-DdWRwgnZf",
       "enode": "enode://e7236a5e24be6c3a0bee10547520044a28f71af506fd48d2c7c9a4e0950983bb41493c716e6121e265af38f9f805103ece6593cb86ec46a08ed8330ed47d18ef@135.181.118.123:30303",
       "pubkey": "e7236a5e24be6c3a0bee10547520044a28f71af506fd48d2c7c9a4e0950983bb41493c716e6121e265af38f9f805103ece6593cb86ec46a08ed8330ed47d18ef",
       "score": 0,
       "lastResponse": "0001-01-01T00:00:00Z",
       "ip": "135.181.118.123",
-      "port": 30303
-    },
-    {
-      "enr": "enr:-KO4QD7MiL6fmTDEt_UfJb4jteg8MqtcFw3a8F0BrJfvn_lpYEu_hdMXv9PcGOnFlK2jK5yGSKZJ4Zm-rF1i9UDAPJGGAYxrqUXfg2V0aMfGhAfJRi6AgmlkgnY0gmlwhIgm_QyJc2VjcDI1NmsxoQJzwCrhkaW8H4Y-X-Tbfxjnir69W-Ic-V4sUBg4e_OypYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://73c02ae191a5bc1f863e5fe4db7f18e78abebd5be21cf95e2c5018387bf3b2a58f5b24676056adb63fe5fcaf3c5e821e8b4308d537364f049f3e4d0ae000e6de@136.38.253.12:30303",
-      "pubkey": "73c02ae191a5bc1f863e5fe4db7f18e78abebd5be21cf95e2c5018387bf3b2a58f5b24676056adb63fe5fcaf3c5e821e8b4308d537364f049f3e4d0ae000e6de",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "136.38.253.12",
       "port": 30303
     },
     {
@@ -194,33 +158,6 @@
       "port": 30303
     },
     {
-      "enr": "enr:-Je4QIJhyA_hDX2SDGB-532vt5zYSXGB87aYVhGOyW8gHEAUZ4f58uzj8ClfWhS66U1DY_rVmv79JfjNBHwWgfkVj18Dg2V0aMfGhAfJRi6AgmlkgnY0gmlwhI4s1-aJc2VjcDI1NmsxoQIi7k_p-X470ryhJEiC4fMAhdSyq6qlCqQHqjEE_6tAb4N0Y3CCdl-DdWRwglgB",
-      "enode": "enode://22ee4fe9f97e3bd2bca1244882e1f30085d4b2abaaa50aa407aa3104ffab406f82deb99ff24d4c044de7f8c4c9bbf9dbc65c746b3383383171e55245e7ac45cc@142.44.215.230:30303?discport=22529",
-      "pubkey": "22ee4fe9f97e3bd2bca1244882e1f30085d4b2abaaa50aa407aa3104ffab406f82deb99ff24d4c044de7f8c4c9bbf9dbc65c746b3383383171e55245e7ac45cc",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "142.44.215.230",
-      "port": 30303
-    },
-    {
-      "enr": "enr:-KO4QKB8AjTdJgd4Fc3QL34P9pW_XH7OeWePx7Fdv1dxlTlkOzLFbpidBSNY1IVVty9_OnIRRMbdz_OG9l_KBAwAbmWGAZu4kHS8g2V0aMfGhAfJRi6AgmlkgnY0gmlwhJBMHjmJc2VjcDI1NmsxoQPAHP7xim8BuSu8LohS7ALk6zJieKpTAlLwiAQ_cta7x4RzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://c01cfef18a6f01b92bbc2e8852ec02e4eb326278aa530252f088043f72d6bbc79507711a4750aa31a2ef9c5ea7d0f63329fb64fd1d9de6a125a7787f69548b11@144.76.30.57:30303",
-      "pubkey": "c01cfef18a6f01b92bbc2e8852ec02e4eb326278aa530252f088043f72d6bbc79507711a4750aa31a2ef9c5ea7d0f63329fb64fd1d9de6a125a7787f69548b11",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "144.76.30.57",
-      "port": 30303
-    },
-    {
-      "enr": "enr:-KO4QAAGyhWGZ2pHWHrPiLsxBLuYVqpt03liQWX9OI6uCzpkQxo914z7pWKUxB2SEGtE3MYkMcx7akP4aubreZavK52GAaJcy5png2V0aMfGhAfJRi6AgmlkgnY0gmlwhJRx1daJc2VjcDI1NmsxoQNFEa9C0v880jhCsfU8HGuRHXLQRupheuePDqJJwxzciYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://4511af42d2ff3cd23842b1f53c1c6b911d72d046ea617ae78f0ea249c31cdc899fe8bdf53f22f5d94eaf47f1c46b505d138095cad43df646b2b085666ec24faf@148.113.213.214:30303",
-      "pubkey": "4511af42d2ff3cd23842b1f53c1c6b911d72d046ea617ae78f0ea249c31cdc899fe8bdf53f22f5d94eaf47f1c46b505d138095cad43df646b2b085666ec24faf",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "148.113.213.214",
-      "port": 30303
-    },
-    {
       "enr": "enr:-J-4QGXmTWRmnxwMftw_8Vj3Y6FAsrgdac8zhaoZlYofq8aNcebuz6Kg7Ck9rMVpjt4kHsolS3TWCtqiiM29FbXPyqSCBxGDZXRox8aEB8lGLoCCaWSCdjSCaXCEmG4c1YlzZWNwMjU2azGhA7-bLMV5BNQCguSx2VGxFqSSFz3pOsYWNoSPkZcBmIGIhHNuYXDAg3RjcIJ2X4N1ZHCCdl8",
       "enode": "enode://bf9b2cc57904d40282e4b1d951b116a492173de93ac61636848f919701988188ba7d5dad8e8f125d8c03fab93e5c2a8f3ff8dba4a7e879b38d9463bdc6f67f75@152.110.28.213:30303",
       "pubkey": "bf9b2cc57904d40282e4b1d951b116a492173de93ac61636848f919701988188ba7d5dad8e8f125d8c03fab93e5c2a8f3ff8dba4a7e879b38d9463bdc6f67f75",
@@ -230,21 +167,21 @@
       "port": 30303
     },
     {
+      "enr": "enr:-Je4QNv8oyisyQFSiP6AUwLzAnaOWzP0WxgkeBfQHFdJZj-aEgLYw0gUe1_8WoVZVQ1vOUUtu54cWrND5TBp5JmXDIYCg2V0aMfGhAfJRi6AgmlkgnY0gmlwhJjsDguJc2VjcDI1NmsxoQNYubeJzwGkimtaLs7Ttt6-tmTPqZm9tTnhTNenSkUfgYN0Y3CCdl-DdWRwgiPw",
+      "enode": "enode://58b9b789cf01a48a6b5a2eced3b6debeb664cfa999bdb539e14cd7a74a451f816ad66992479ce7ed477e98bb97212e7803cdc3430e21d02db26a0966e3b37df1@152.236.14.11:30303?discport=9200",
+      "pubkey": "58b9b789cf01a48a6b5a2eced3b6debeb664cfa999bdb539e14cd7a74a451f816ad66992479ce7ed477e98bb97212e7803cdc3430e21d02db26a0966e3b37df1",
+      "score": 0,
+      "lastResponse": "0001-01-01T00:00:00Z",
+      "ip": "152.236.14.11",
+      "port": 30303
+    },
+    {
       "enr": "enr:-KO4QHdxns8dPpWm6HIMtpl5US6OdjSkGGoDvSkOPlSe_CjzFUFlAw0Ktof3QrbJmJbGl8MmTJqi2Yq7Q7XiC8fl-_WGAZrK-IJKg2V0aMfGhAfJRi6AgmlkgnY0gmlwhJg1p2iJc2VjcDI1NmsxoQIR-SyK0vOGuqJ-81WckBq_18-eV-EtkeC8A4OavriQqYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
       "enode": "enode://11f92c8ad2f386baa27ef3559c901abfd7cf9e57e12d91e0bc03839abeb890a98e6fb7c30a867c6fb411ace8b34fb0ea263018d578d5ac96ca1dcfd2aecce67c@152.53.167.104:30303",
       "pubkey": "11f92c8ad2f386baa27ef3559c901abfd7cf9e57e12d91e0bc03839abeb890a98e6fb7c30a867c6fb411ace8b34fb0ea263018d578d5ac96ca1dcfd2aecce67c",
       "score": 0,
       "lastResponse": "0001-01-01T00:00:00Z",
       "ip": "152.53.167.104",
-      "port": 30303
-    },
-    {
-      "enr": "enr:-KO4QGajes0gZXaRWv-80IEvvCntHB1_QFkyL-GlVfVekCTSGpX8q62iJHAJ98wyBNjyRiQrYtYL8v7hqO3ku09uKPGGAZclAy2Tg2V0aMfGhAfJRi6AgmlkgnY0gmlwhKfrIiaJc2VjcDI1NmsxoQOPTGnKePZT4LwSIC5emVb6zvK2Qci4D3zTXRtxc5XGrIRzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://8f4c69ca78f653e0bc12202e5e9956facef2b641c8b80f7cd35d1b717395c6ac657c47529f245753d3d2a2dbf11cbb379201715800e6a0c83d0e4418500a85e5@167.235.34.38:30303",
-      "pubkey": "8f4c69ca78f653e0bc12202e5e9956facef2b641c8b80f7cd35d1b717395c6ac657c47529f245753d3d2a2dbf11cbb379201715800e6a0c83d0e4418500a85e5",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "167.235.34.38",
       "port": 30303
     },
     {
@@ -266,21 +203,21 @@
       "port": 30303
     },
     {
-      "enr": "enr:-KO4QDGqaLE0iPnNyQeL1ql4tUYBGdr4Jn0U1Auv0aUduYXZfK5svdrZg2of52En7H50JKgQH1sgPZjnU7NEgqcrMn2GAaBtYrZPg2V0aMfGhAfJRi6AgmlkgnY0gmlwhKon1imJc2VjcDI1NmsxoQL2HmkdTI5n-JDe2F5r07LF5ielQOVLG5wXcmQ9VQOf64RzbmFwwIN0Y3CCdl-DdWRwgnZf",
-      "enode": "enode://f61e691d4c8e67f890ded85e6bd3b2c5e627a540e54b1b9c1772643d55039febd0d79ed778dda20b929811a9973fe1b989feffc8ac16655e73b6704e619c4fae@170.39.214.41:30303",
-      "pubkey": "f61e691d4c8e67f890ded85e6bd3b2c5e627a540e54b1b9c1772643d55039febd0d79ed778dda20b929811a9973fe1b989feffc8ac16655e73b6704e619c4fae",
-      "score": 0,
-      "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "170.39.214.41",
-      "port": 30303
-    },
-    {
       "enr": "enr:-KO4QBdqdHktFBbUXzMtPd7-i0hiplFx2cYGHX_NhA67X1cPO3RC-3kDlu2J4MqqwBGmEhXoTE2UfnpisK3HSP4FsxKGAZrxjy6gg2V0aMfGhAfJRi6AgmlkgnY0gmlwhBJ3bB2Jc2VjcDI1NmsxoQOedCE0SugrSbBfxR2G8Mtj7iITul_hRMdsMlTWopkiuYRzbmFwwIN0Y3CCdl-DdWRwgnZf",
       "enode": "enode://9e7421344ae82b49b05fc51d86f0cb63ee2213ba5fe144c76c3254d6a29922b91fd21e2424c8b8e10239fecdc60ee3b9023925bb9d324536e3dcc982b18d4409@18.119.108.29:30303",
       "pubkey": "9e7421344ae82b49b05fc51d86f0cb63ee2213ba5fe144c76c3254d6a29922b91fd21e2424c8b8e10239fecdc60ee3b9023925bb9d324536e3dcc982b18d4409",
       "score": 0,
       "lastResponse": "0001-01-01T00:00:00Z",
       "ip": "18.119.108.29",
+      "port": 30303
+    },
+    {
+      "enr": "enr:-KO4QAMIJUpAs-9m5vJrNpEcZZ_OQMg2Bq5io2R2s4tP0xqDVnI-q9ME2nbye5lfflAOjSfuwZkYwW3urBU6RGNZ45CGAaKBFONgg2V0aMfGhAfJRi6AgmlkgnY0gmlwhBKCmIyJc2VjcDI1NmsxoQMHhbmHw5OSTyfLZcyLVznoiRhlFyXkGv9YzqjosJPq-IRzbmFwwIN0Y3CCdl-DdWRwgnZf",
+      "enode": "enode://0785b987c393924f27cb65cc8b5739e88918651725e41aff58cea8e8b093eaf8f97109c9d515c1d9d924c77c14188db3c0f498b6dc6b71341fd06fcbe619aac9@18.130.152.140:30303",
+      "pubkey": "0785b987c393924f27cb65cc8b5739e88918651725e41aff58cea8e8b093eaf8f97109c9d515c1d9d924c77c14188db3c0f498b6dc6b71341fd06fcbe619aac9",
+      "score": 0,
+      "lastResponse": "0001-01-01T00:00:00Z",
+      "ip": "18.130.152.140",
       "port": 30303
     },
     {
@@ -320,6 +257,24 @@
       "port": 30303
     },
     {
+      "enr": "enr:-KO4QCuePz2Jiq4EeRoAMdQF72xwXoV7CX2c_-yglPQqfPOzaga26GnPOeaQyBxMdXrGyUxcUKS0XPsnKAbIaUP6v_GGAZxRemeXg2V0aMfGhAfJRi6AgmlkgnY0gmlwhIjzZvSJc2VjcDI1NmsxoQMyAm6-kA5thdtXGsZL0AuPjmJvlJSaySJIlO0_IpzUiIRzbmFwwIN0Y3CCdmCDdWRwgnZg",
+      "enode": "enode://32026ebe900e6d85db571ac64bd00b8f8e626f94949ac9224894ed3f229cd48822d01d953c2aae39614d938e7b3f7ba99f74d183674ccfcf9a18c5d8281e0de9@136.243.102.244:30304",
+      "pubkey": "32026ebe900e6d85db571ac64bd00b8f8e626f94949ac9224894ed3f229cd48822d01d953c2aae39614d938e7b3f7ba99f74d183674ccfcf9a18c5d8281e0de9",
+      "score": 0,
+      "lastResponse": "0001-01-01T00:00:00Z",
+      "ip": "136.243.102.244",
+      "port": 30304
+    },
+    {
+      "enr": "enr:-J24QI9K1_odU0fycbdticljw9wwxJgdN7YQx5YkaT8yxaGVXqZ-qnd6Yfn8PCeOkmLaV73QA3stWgrIW5N1NFwrxbSGAaGxCvjKg2V0aMfGhAfJRi6AgmlkgnY0gmlwhI1em9qJc2VjcDI1NmsxoQKSl9YxwKKuE8F--W5vamWPhV6KRDtgmvDQv7NZgNeK6IN0Y3CCdmCDdWRwgnZg",
+      "enode": "enode://9297d631c0a2ae13c17ef96e6f6a658f855e8a443b609af0d0bfb35980d78ae856857f23e24ee4dcee72051b6a203f514a48ea73a479facddecbb0a89835f404@141.94.155.218:30304",
+      "pubkey": "9297d631c0a2ae13c17ef96e6f6a658f855e8a443b609af0d0bfb35980d78ae856857f23e24ee4dcee72051b6a203f514a48ea73a479facddecbb0a89835f404",
+      "score": 0,
+      "lastResponse": "0001-01-01T00:00:00Z",
+      "ip": "141.94.155.218",
+      "port": 30304
+    },
+    {
       "enr": "enr:-Je4QKpyQKDylQKjMLp3Ouu4ZskSB5DdUpK02FiVzKMthuPXD66qda-e7FLFXIQ9ZQ1hW7WZU6vT1SFF4OBmh8rAkBx4g2V0aMfGhAfJRi6AgmlkgnY0gmlwhKfrAIiJc2VjcDI1NmsxoQNuZJfQb1RTnVg7KYvQZkG6X005C59B05O9pUwpUXMrYYN0Y3CCdmCDdWRwgnZg",
       "enode": "enode://6e6497d06f54539d583b298bd06641ba5f4d390b9f41d393bda54c2951732b61f8f6dd9ce2d95c29bc085358ac516d8fa4ead98ad153da352407c7a767925145@167.235.0.136:30304",
       "pubkey": "6e6497d06f54539d583b298bd06641ba5f4d390b9f41d393bda54c2951732b61f8f6dd9ce2d95c29bc085358ac516d8fa4ead98ad153da352407c7a767925145",
@@ -338,13 +293,13 @@
       "port": 30305
     },
     {
-      "enr": "enr:-Je4QAs8nFgNcYIo-mZ8xHf0EV8nPVi5zEiUkoEEysU4VnK-WGwYe2rYWPDGNX_XJCcnIO4FTOD7rZ9xzgti1HPkanACg2V0aMfGhAfJRi6AgmlkgnY0gmlwhKMFGuWJc2VjcDI1NmsxoQP4VIOIr2TvnSUiEl171pAyoQ9HCyQ4BaCq-fmx-19rEYN0Y3CCnW-DdWRwgp1w",
-      "enode": "enode://f8548388af64ef9d2522125d7bd69032a10f470b243805a0aaf9f9b1fb5f6b11c4eba21cfa7150823561248f67b0696a1009d9c0a9a38ea2a72ea5a64d44e85f@163.5.26.229:40303?discport=40304",
-      "pubkey": "f8548388af64ef9d2522125d7bd69032a10f470b243805a0aaf9f9b1fb5f6b11c4eba21cfa7150823561248f67b0696a1009d9c0a9a38ea2a72ea5a64d44e85f",
+      "enr": "enr:-KO4QHdx2zsJ0tlzkgcnJ9yqBm0rluSx2O6vUA2OGy-Jp6mAS6cjisSrmlxt_-A0jbpxbrIF1EuepD1NC_lucB8t2e6GAaJZUcD7g2V0aMfGhAfJRi6AgmlkgnY0gmlwhGxIfCiJc2VjcDI1NmsxoQPaIeqQEkQDTufs0lPxtmrZSEYOxb7cFxE9_-fcAKYJ7IRzbmFwwIN0Y3CCdsSDdWRwgnbE",
+      "enode": "enode://da21ea901244034ee7ecd253f1b66ad948460ec5bedc17113dffe7dc00a609ec9a360d8d65e4a2661f62767416e5ea446ffd98e46bbbd4f38ca73c2a64a058fd@108.72.124.40:30404",
+      "pubkey": "da21ea901244034ee7ecd253f1b66ad948460ec5bedc17113dffe7dc00a609ec9a360d8d65e4a2661f62767416e5ea446ffd98e46bbbd4f38ca73c2a64a058fd",
       "score": 0,
       "lastResponse": "0001-01-01T00:00:00Z",
-      "ip": "163.5.26.229",
-      "port": 40303
+      "ip": "108.72.124.40",
+      "port": 30404
     }
   ],
   "bootnodes": null
